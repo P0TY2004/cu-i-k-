@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="lut_ip_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="axi_vip_pkg" />
+            <top_module name="glbl" />
+            <top_module name="lut_ip_tb" />
+            <top_module name="std" />
+            <top_module name="xil_common_vip_pkg" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="23,359.173 ns"></ZoomStartTime>
+      <ZoomEndTime time="23,960.674 ns"></ZoomEndTime>
+      <Cursor1Time time="23,560.673 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="258"></NameColumnWidth>
+      <ValueColumnWidth column_width="126"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="14" />
+   <wvobject fp_name="/lut_ip_tb/aclk" type="logic">
+      <obj_property name="ElementShortName">aclk</obj_property>
+      <obj_property name="ObjectShortName">aclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lut_ip_tb/aresetn" type="logic">
+      <obj_property name="ElementShortName">aresetn</obj_property>
+      <obj_property name="ObjectShortName">aresetn</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lut_ip_tb/ext_idx_in" type="array">
+      <obj_property name="ElementShortName">ext_idx_in[7:0]</obj_property>
+      <obj_property name="ObjectShortName">ext_idx_in[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lut_ip_tb/ext_data_out" type="array">
+      <obj_property name="ElementShortName">ext_data_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">ext_data_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lut_ip_tb/resp" type="array">
+      <obj_property name="ElementShortName">resp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">resp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lut_ip_tb/rdata" type="array">
+      <obj_property name="ElementShortName">rdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lut_ip_tb/err_cnt" type="array">
+      <obj_property name="ElementShortName">err_cnt[31:0]</obj_property>
+      <obj_property name="ObjectShortName">err_cnt[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lut_ip_tb/DUT/design_1_i/lut_ip_0/U0/lut_ip_v1_0_S_AXI_inst/lut_mem" type="array">
+      <obj_property name="ElementShortName">lut_mem[0:255][15:0]</obj_property>
+      <obj_property name="ObjectShortName">lut_mem[0:255][15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lut_ip_tb/DUT/design_1_i/lut_ip_0/U0/lut_ip_v1_0_S_AXI_inst/slv_reg0" type="array">
+      <obj_property name="ElementShortName">slv_reg0[31:0]</obj_property>
+      <obj_property name="ObjectShortName">slv_reg0[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lut_ip_tb/DUT/design_1_i/lut_ip_0/U0/lut_ip_v1_0_S_AXI_inst/slv_reg_wren" type="logic">
+      <obj_property name="ElementShortName">slv_reg_wren</obj_property>
+      <obj_property name="ObjectShortName">slv_reg_wren</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lut_ip_tb/DUT/design_1_i/lut_ip_0/U0/lut_ip_v1_0_S_AXI_inst/axi_awaddr" type="array">
+      <obj_property name="ElementShortName">axi_awaddr[3:0]</obj_property>
+      <obj_property name="ObjectShortName">axi_awaddr[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lut_ip_tb/DUT/design_1_i/lut_ip_0/U0/lut_ip_v1_0_S_AXI_inst/axi_wready" type="logic">
+      <obj_property name="ElementShortName">axi_wready</obj_property>
+      <obj_property name="ObjectShortName">axi_wready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lut_ip_tb/DUT/design_1_i/lut_ip_0/U0/lut_ip_v1_0_S_AXI_inst/wr_count" type="array">
+      <obj_property name="ElementShortName">wr_count[15:0]</obj_property>
+      <obj_property name="ObjectShortName">wr_count[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/lut_ip_tb/DUT/design_1_i/lut_ip_0/U0/lut_ip_v1_0_S_AXI_inst/lut_axi_rdata" type="array">
+      <obj_property name="ElementShortName">lut_axi_rdata[15:0]</obj_property>
+      <obj_property name="ObjectShortName">lut_axi_rdata[15:0]</obj_property>
+   </wvobject>
+</wave_config>
