@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="lut_ip" location="C:/Users/kingo/workspace/lut_ip" platform="C:/Users/kingo/workspace/design_1_wrapper_9/export/design_1_wrapper_9/design_1_wrapper_9.xpfm" platformUID="xilinx:arty-a7-35::0.0(custom)" systemProject="lut_ip_system" sysConfig="design_1_wrapper_9" runtime="cpp" cpu="standalone_microblaze_0" cpuInstance="microblaze_0" os="standalone" mssSignature="f17870443e7ebc3198bad20c5fb2c154">
+  <configuration name="Debug" id="xilinx.gnu.mb.exe.debug.1351542596">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.mb.exe.release.2069179560" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="hello_world"/>
+</sdkproject:SdkProject>

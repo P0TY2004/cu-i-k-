@@ -1,0 +1,21 @@
+2026-12-29T10:36:09.684345100255-10:36:09 **** Incremental Build of configuration Debug for project lut_ip ****
+000-make all 
+000-'Building file: ../src/helloworld.c'
+000-'Invoking: MicroBlaze gcc compiler'
+000-mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -IC:/Users/kingo/workspace/design_1_wrapper_9/export/design_1_wrapper_9/sw/design_1_wrapper_9/standalone_microblaze_0/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+000-'Finished building: ../src/helloworld.c'
+000-' '
+000-'Building target: lut_ip.elf'
+000-'Invoking: MicroBlaze gcc linker'
+000-mb-gcc -Wl,-T -Wl,../src/lscript.ld -LC:/Users/kingo/workspace/design_1_wrapper_9/export/design_1_wrapper_9/sw/design_1_wrapper_9/standalone_microblaze_0/bsplib/lib -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "lut_ip.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+000-'Finished building target: lut_ip.elf'
+000-' '
+000-'Invoking: MicroBlaze Print Size'
+000-mb-size lut_ip.elf  |tee "lut_ip.elf.size"
+000-   text	   data	    bss	    dec	    hex	filename
+000-   7616	    268	   3108	  10992	   2af0	lut_ip.elf
+000-'Finished building: lut_ip.elf.size'
+000-' '
+00255-
+10:36:17 Build Finished (took 7s.904ms)
+
